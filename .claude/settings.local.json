@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat \"/c/Users/isaik/Downloads/portfolio_export/part1/Private & Shared/Sai Kiran Yadav CV & Portfolio 4dc3cf34096046c6a1ebedf784c36a79.html\")",
+      "Bash(sed 's/<[^>]*>//g')",
+      "Bash(python3 -c \":*)",
+      "Bash(node -e \":*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node --version)",
+      "Bash(cmd //c \"where npx\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(cmd //c \"node -e \"\"require\\(''http-server''\\)\"\"\")",
+      "Bash(cmd //c \"node -e \"\"require\\(''serve''\\)\"\"\")",
+      "Bash(cmd //c \"for /f \"\"tokens=5\"\" %a in \\(''netstat -ano ^| findstr :3000''\\) do taskkill /PID %a /F\")",
+      "Bash(fuser -k 3000/tcp)"
+    ]
+  }
+}

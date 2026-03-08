@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--  ① Change this title  -->
+  <title>Your Project Title | Sai Kiran Yadav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../project.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="../../index.html#projects" class="nav-back">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Back to Portfolio
+    </a>
+    <a href="../../index.html" class="nav-logo">SK<span class="accent">.</span></a>
+  </nav>
+
+  <!--  ② Replace thumbnail.png with your own image  -->
+  <div class="project-hero">
+    <img src="thumbnail.png" alt="Your Project Title" />
+    <div class="project-hero-overlay">
+      <!--  ③ Change the category  -->
+      <span class="project-category">Data Engineering</span>
+      <!--  ④ Change the title  -->
+      <h1 class="project-title">Your Project Title</h1>
+    </div>
+  </div>
+
+  <div class="project-body">
+
+    <!--  ⑤ Add / remove buttons as needed  -->
+    <div class="project-meta">
+      <!-- GitHub link -->
+      <a href="https://github.com/isaikirany/YOUR_REPO" target="_blank" rel="noopener" class="btn-github">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        View on GitHub
+      </a>
+      <!-- Live demo link (remove if not applicable) -->
+      <!-- <a href="https://your-live-demo.com" target="_blank" rel="noopener" class="btn-live">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        Live Demo
+      </a> -->
+      <!-- Internal project (use instead of links if private) -->
+      <!-- <span class="btn-no-link">Internal Project</span> -->
+    </div>
+
+    <span class="section-label">Overview</span>
+    <!--  ⑥ Write your project description  -->
+    <div class="project-desc">
+      <p>
+        Describe what this project does and <strong>why it matters</strong>. What problem does it solve?
+        What was your approach? Keep it concise — 2-3 paragraphs.
+      </p>
+      <p>
+        Mention key technical details: architecture choices, scale of data, performance improvements,
+        business impact. Use <strong>bold</strong> for important terms and numbers.
+      </p>
+    </div>
+
+    <!--  ⑦ Update the tech tags  -->
+    <span class="section-label">Tech Stack</span>
+    <div class="tags-wrap">
+      <span class="tag">Tool 1</span>
+      <span class="tag">Tool 2</span>
+      <span class="tag">Tool 3</span>
+      <span class="tag">Tool 4</span>
+    </div>
+
+    <!--  ⑧ OPTIONAL: Add screenshots
+          Drop screenshot images in this folder and update src paths  -->
+    <!-- <div class="screenshots">
+      <span class="section-label">Screenshots</span>
+      <div class="screenshots-grid">
+        <div class="screenshot-item">
+          <img src="screenshot-1.png" alt="Description" />
+          <div class="screenshot-caption">Caption for this screenshot</div>
+        </div>
+        <div class="screenshot-item">
+          <img src="screenshot-2.png" alt="Description" />
+          <div class="screenshot-caption">Caption for this screenshot</div>
+        </div>
+      </div>
+    </div> -->
+
+    <!--  ⑨ OPTIONAL: Add a demo video
+          Option A — Local MP4: place demo.mp4 in this folder
+          Option B — YouTube: replace VIDEO_ID in the iframe src  -->
+    <!-- <div class="video-section">
+      <span class="section-label">Demo Video</span>
+      <div class="video-wrap">
+        <video controls poster="thumbnail.png">
+          <source src="demo.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div> -->
+
+    <!-- YouTube option:
+    <div class="video-section">
+      <span class="section-label">Demo Video</span>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+          title="Project Demo" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div> -->
+
+    <div class="divider"></div>
+
+    <!--  ⑩ Update prev/next navigation  -->
+    <div class="project-nav">
+      <a href="../PREVIOUS-PROJECT-FOLDER/index.html" class="prev">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        <div>
+          <span class="project-nav-label">Previous</span>
+          <span class="project-nav-title">Previous Project Name</span>
+        </div>
+      </a>
+      <a href="../NEXT-PROJECT-FOLDER/index.html" class="next">
+        <div>
+          <span class="project-nav-label">Next</span>
+          <span class="project-nav-title">Next Project Name</span>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>

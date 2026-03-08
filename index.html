@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kiran Yadav | Data Engineer & Agentic AI</title>
+  <meta name="description" content="Sai Kiran Yadav – Big Data Engineer specializing in Azure, AWS, PySpark, and Agentic AI. Building scalable ETL pipelines and intelligent data platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">SK<span class="accent">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#videos" class="nav-link">Videos</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <!-- Animated canvas background -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- ── OPTION: VIDEO BACKGROUND ──────────────────────────────────
+         To use a video background:
+         1. Place your MP4 file at: assets/videos/hero-bg.mp4
+         2. Remove the comment markers below
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/videos/hero-bg.mp4" type="video/mp4" />
+    </video>
+    ──────────────────────────────────────────────────────────────── -->
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> Open to Opportunities
+      </div>
+      <h1 class="hero-name">
+        Sai Kiran<br /><span class="accent gradient-text">Yadav</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-sub">
+        Big Data Engineer &nbsp;·&nbsp; Azure &amp; AWS Cloud &nbsp;·&nbsp; PySpark &nbsp;·&nbsp; Agentic AI
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/saikiranydv" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/isaikirany" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        </a>
+        <a href="mailto:saikiranydv7@gmail.com" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">Turning Data into <span class="accent">Intelligence</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <img src="assets/profile.jpeg" alt="Sai Kiran Yadav" />
+            <div class="photo-glow"></div>
+          </div>
+          <div class="photo-decoration"></div>
+        </div>
+        <div class="about-text reveal">
+          <p class="lead">
+            Skilled Big Data Engineer with an outstanding performance record designing and implementing efficient ETL processes across
+            <span class="highlight">Azure</span>, <span class="highlight">AWS</span>, and <span class="highlight">GCP</span>.
+          </p>
+          <p>
+            Proficient in Python, SQL, PySpark, and cloud-based data platforms. I collaborate with cross-functional teams to deliver
+            high-quality solutions — saving project costs by <span class="highlight">~20%</span> and cutting migration times
+            from weeks to hours.
+          </p>
+          <p>
+            Currently building at the intersection of <span class="highlight">data engineering</span> and
+            <span class="highlight">agentic AI</span>, designing intelligent pipelines that don't just move data — they understand it.
+          </p>
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-num" data-target="6">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="4">0</span>
+              <span class="stat-label">Companies</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">MS Certs</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="6">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Toolkit</span>
+        <h2 class="section-title">Skills &amp; <span class="accent">Technologies</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <h3 class="skill-category">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Programming
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Python</span><span class="skill-pct">95%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>SQL</span><span class="skill-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>PySpark / Spark</span><span class="skill-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Hadoop</span><span class="skill-pct">70%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3 class="skill-category">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            Cloud &amp; Data Platforms
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Azure (ADF, Synapse, ADLS)</span><span class="skill-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Databricks / Delta Lake</span><span class="skill-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>AWS (Glue, EMR, Redshift, S3)</span><span class="skill-pct">82%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>GCP (BigQuery, Data Fusion)</span><span class="skill-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3 class="skill-category">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Analytics &amp; BI
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Power BI</span><span class="skill-pct">82%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>SSIS / SSRS</span><span class="skill-pct">82%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Looker / Looker Studio</span><span class="skill-pct">68%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="68"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Amazon QuickSight / Athena</span><span class="skill-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech tag cloud -->
+      <div class="tech-tags reveal">
+        <span class="tag">Azure Data Factory</span>
+        <span class="tag">Azure Synapse</span>
+        <span class="tag">AWS Glue</span>
+        <span class="tag">Amazon EMR</span>
+        <span class="tag">Amazon Redshift</span>
+        <span class="tag">BigQuery</span>
+        <span class="tag">Delta Lake</span>
+        <span class="tag">Medallion Architecture</span>
+        <span class="tag">HL7</span>
+        <span class="tag">HIPAA</span>
+        <span class="tag">Unity Catalog</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">SCD Type 2</span>
+        <span class="tag">Agentic AI</span>
+        <span class="tag">LangChain</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ═══ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Career</span>
+        <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Nov 2024 – Present</span>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <h3 class="timeline-role">Data Engineer</h3>
+            <span class="timeline-company">Blooming Health</span>
+            <ul class="timeline-bullets">
+              <li>Engineered metadata-driven ETL pipelines on <strong>AWS Glue</strong> and <strong>Amazon EMR</strong> (PySpark/Python, SQL) to ingest and transform PHI/PII healthcare data into Amazon S3, improving ingestion efficiency under HIPAA-aligned processing.</li>
+              <li>Designed reusable SQL transformation frameworks and modeled analytics-ready warehouse tables in <strong>Amazon Redshift</strong> using star and snowflake schemas, accelerating compliance reporting by <strong>30%</strong>.</li>
+              <li>Developed and deployed <strong>Amazon QuickSight</strong> dashboards on Redshift and Athena, providing real-time insights for 8+ business and clinical stakeholders.</li>
+              <li>Implemented automated data quality checks and HIPAA-compliant security controls using <strong>AWS Lake Formation</strong> and IAM, reducing data quality incidents by <strong>10%</strong>.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>AWS Glue</span><span>Amazon EMR</span><span>Redshift</span><span>PySpark</span><span>HIPAA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jun 2024 – Sep 2024</span>
+            </div>
+            <h3 class="timeline-role">Data Engineer Co-op / Intern</h3>
+            <span class="timeline-company">ZOLL Medical Corporation</span>
+            <ul class="timeline-bullets">
+              <li>Migrated on-prem ETL workflows to <strong>Azure Data Factory</strong>, <strong>Azure Synapse Analytics</strong>, and <strong>Azure Databricks</strong> (Delta Lake), implementing Bronze/Silver/Gold medallion architecture, saving approximately <strong>$60K annually</strong>.</li>
+              <li>Engineered Databricks notebooks using fuzzy-matching to reconcile provider master data with the NPPES database, reducing manual reconciliation time by <strong>70%</strong>.</li>
+              <li>Enhanced ADF pipeline reliability with advanced error handling and Azure Monitor + Logic Apps alerting, reducing time-to-detect failures significantly.</li>
+              <li>Designed and deployed <strong>Power BI</strong> reports on the Gold Delta layer, tracking inventory, material waste, and reusability for cost control.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Azure Databricks</span><span>ADF</span><span>Delta Lake</span><span>Power BI</span><span>Medallion</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mar 2023 – Dec 2023</span>
+            </div>
+            <h3 class="timeline-role">Data Engineer</h3>
+            <span class="timeline-company">Blooming Health</span>
+            <ul class="timeline-bullets">
+              <li>Orchestrated <strong>BigQuery</strong> scheduled queries using federated queries to PostgreSQL for near real-time data integration, improving metric freshness for outreach monitoring.</li>
+              <li>Engineered a MongoDB-to-BigQuery ingestion pipeline using <strong>Google Cloud Data Fusion</strong>, delivering reliable, schema-consistent datasets for analytics.</li>
+              <li>Optimized BigQuery views by refactoring schemas into nested/repeated structures, reducing query compute costs by approximately <strong>50%</strong>.</li>
+              <li>Designed and delivered <strong>Looker</strong> dashboards for billing, invoicing, and message volume tracking, providing self-service visibility into usage and revenue trends.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>BigQuery</span><span>GCP</span><span>MongoDB</span><span>Data Fusion</span><span>Looker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Oct 2019 – Feb 2023</span>
+            </div>
+            <h3 class="timeline-role">Senior Data Engineer</h3>
+            <span class="timeline-company">Allscripts</span>
+            <ul class="timeline-bullets">
+              <li>Led third-party vendor data migrations using reusable <strong>Azure Data Factory</strong> pipelines with <strong>Databricks Autoloader</strong>, cutting migration time from ~2 weeks to <strong>under 4 hours</strong> per source.</li>
+              <li>Managed claims data within the RCMS data warehouse using <strong>SCD Type 2</strong> dimensions in Delta Lake Silver and Gold layers, improving regulatory analytics.</li>
+              <li>Engineered and maintained <strong>HL7 interfaces</strong> for healthcare vendors including Epic, eClinicalWorks, Labcorp, and Quest, supporting interoperable clinical and billing analytics.</li>
+              <li>Governed PHI access using <strong>Unity Catalog</strong> (fine-grained permissions, data lineage), aligning architecture with clinical workflows and compliance requirements.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Azure Databricks</span><span>ADF</span><span>HL7</span><span>Unity Catalog</span><span>HIPAA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Aug 2018 – May 2019</span>
+            </div>
+            <h3 class="timeline-role">Data Engineer</h3>
+            <span class="timeline-company">Tech Mahindra</span>
+            <ul class="timeline-bullets">
+              <li>Engineered big data ETL pipelines using <strong>Apache Spark on Amazon EMR</strong> to process high-volume banking and customer data into a centralized Amazon S3 data lake.</li>
+              <li>Implemented a medallion architecture (Bronze/Silver/Gold) using Hive external tables on EMR backed by S3, standardizing data refinement from raw ingestion to curated layers.</li>
+              <li>Reduced EMR cluster resource consumption by optimizing Spark jobs (partitioning, file sizing, join strategies), enhancing processing efficiency and lowering compute costs.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Spark</span><span>Amazon EMR</span><span>S3</span><span>Hive</span><span>Power BI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      </div>
+      <!-- Cards rendered dynamically from projects/data.js -->
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ═══ DEMO VIDEOS ═══ -->
+  <section class="section" id="videos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Showcase</span>
+        <h2 class="section-title">Demo <span class="accent">Videos</span></h2>
+        <p class="section-sub">Watch real-world implementations of my data engineering solutions in action.</p>
+      </div>
+      <div class="videos-grid">
+
+        <!--
+          ╔════════════════════════════════════════════════════╗
+          ║  HOW TO ADD YOUR VIDEOS                           ║
+          ║                                                   ║
+          ║  Option A – Local MP4:                            ║
+          ║    1. Place your file in: assets/videos/          ║
+          ║    2. Remove the placeholder div                  ║
+          ║    3. Uncomment the <video> tag below             ║
+          ║                                                   ║
+          ║  Option B – YouTube:                              ║
+          ║    Replace VIDEO_ID with your YouTube video ID    ║
+          ║    in the iframe src below                        ║
+          ╚════════════════════════════════════════════════════╝
+        -->
+
+        <div class="video-card reveal">
+          <div class="video-wrapper">
+            <!-- LOCAL VIDEO OPTION:
+            <video controls poster="assets/projects/data-quality-pipeline.png">
+              <source src="assets/videos/demo-1.mp4" type="video/mp4" />
+            </video>
+            -->
+            <!-- YOUTUBE OPTION:
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+              title="Data Pipeline Demo" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+            -->
+            <div class="video-placeholder" onclick="this.innerHTML='<p style=\'color:#00d4ff;font-family:var(--font-mono)\'>Add your video file to assets/videos/ and uncomment the video tag in index.html</p>'">
+              <div class="play-ring">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+              <p>AWS Glue ETL Pipeline Demo</p>
+              <span>Click to see instructions</span>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3>Healthcare Data Pipeline – Blooming Health</h3>
+            <p>End-to-end ETL flow from raw PHI data ingestion to HIPAA-compliant Redshift analytics layer.</p>
+          </div>
+        </div>
+
+        <div class="video-card reveal">
+          <div class="video-wrapper">
+            <div class="video-placeholder" onclick="this.innerHTML='<p style=\'color:#00d4ff;font-family:var(--font-mono)\'>Add your video file to assets/videos/ and uncomment the video tag in index.html</p>'">
+              <div class="play-ring">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+              <p>Azure Databricks Migration Demo</p>
+              <span>Click to see instructions</span>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3>On-Prem to Azure Migration – ZOLL Medical</h3>
+            <p>Live demonstration of the medallion architecture migration, cutting infrastructure costs by $60K/year.</p>
+          </div>
+        </div>
+
+        <div class="video-card reveal">
+          <div class="video-wrapper">
+            <div class="video-placeholder" onclick="this.innerHTML='<p style=\'color:#00d4ff;font-family:var(--font-mono)\'>Add your video file to assets/videos/ and uncomment the video tag in index.html</p>'">
+              <div class="play-ring">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+              <p>Supply Sight 360 Dashboard Demo</p>
+              <span>Click to see instructions</span>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3>Supply Chain Power BI Dashboard</h3>
+            <p>Interactive walkthrough of the Supply Sight 360 dashboard, showcasing real-time inventory analytics.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ═══ -->
+  <section class="section section-alt" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Microsoft <span class="accent">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg width="40" height="40" viewBox="0 0 50 50" fill="none">
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" fill="url(#cert-grad)" opacity="0.15"/>
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" stroke="#00d4ff" stroke-width="1.5"/>
+              <path d="M15 22L22 29L35 18" stroke="#00d4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="cert-grad" x1="0" y1="0" x2="50" y2="50"><stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Microsoft</span>
+            <h3 class="cert-title">Azure Data Engineer Associate</h3>
+            <span class="cert-code">DP-203</span>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg width="40" height="40" viewBox="0 0 50 50" fill="none">
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" fill="url(#cert-grad2)" opacity="0.15"/>
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" stroke="#8b5cf6" stroke-width="1.5"/>
+              <path d="M15 22L22 29L35 18" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="cert-grad2" x1="0" y1="0" x2="50" y2="50"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Microsoft</span>
+            <h3 class="cert-title">Power BI Data Analyst Associate</h3>
+            <span class="cert-code">PL-300</span>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon">
+            <svg width="40" height="40" viewBox="0 0 50 50" fill="none">
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" fill="url(#cert-grad3)" opacity="0.15"/>
+              <path d="M25 5L5 15V35L25 45L45 35V15L25 5Z" stroke="#06b6d4" stroke-width="1.5"/>
+              <path d="M15 22L22 29L35 18" stroke="#06b6d4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="cert-grad3" x1="0" y1="0" x2="50" y2="50"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Microsoft</span>
+            <h3 class="cert-title">Azure Fundamentals</h3>
+            <span class="cert-code">AZ-900</span>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+
+      </div>
+
+      <!-- Education -->
+      <div class="education reveal">
+        <h3 class="edu-heading">Education</h3>
+        <div class="edu-grid">
+          <div class="edu-item">
+            <span class="edu-years">2023 – 2024</span>
+            <h4>M.S. Information Systems</h4>
+            <p>Robert Morris University, Moon Township, PA</p>
+            <span class="edu-focus">Concentration: Information Management · Data Analytics · AWS Cloud Computing</span>
+          </div>
+          <div class="edu-item">
+            <span class="edu-years">2014 – 2018</span>
+            <h4>B.Tech Electronics &amp; Computer Engineering</h4>
+            <p>Mahaveer Institute of Science and Technology, Hyderabad, India</p>
+            <span class="edu-focus">Computer Networks · Programming · RDBMS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <p class="section-sub">Open to data engineering roles, agentic AI projects, and consulting opportunities.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card reveal" href="mailto:saikiranydv7@gmail.com">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">saikiranydv7@gmail.com</span>
+          </div>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="contact-card reveal" href="tel:+14124407557">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.49 12 19.79 19.79 0 011.42 3.4 2 2 0 013.42 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.4a16 16 0 006.29 6.29l.77-.77a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+1 (412) 440-7557</span>
+          </div>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="contact-card reveal" href="https://www.linkedin.com/in/saikiranydv" target="_blank" rel="noopener">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/saikiranydv</span>
+          </div>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a class="contact-card reveal" href="https://github.com/isaikirany" target="_blank" rel="noopener">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/isaikirany</span>
+          </div>
+          <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Sai Kiran Yadav</span>
+        <span class="footer-copy">© 2025 · Built with purpose</span>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/saikiranydv" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/isaikirany" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:saikiranydv7@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
